@@ -76,6 +76,7 @@ A curated list of the best resources in psychology and mental health, covering b
 - [Ten Percent Happier](https://www.tenpercent.com/) - Web & Mobile app that provides guided meditations on topics ranging from anxiety and stress to parenting and sleep, as well as videos, bite-sized stories, and inspiration you can listen to on the go.
 - `Self Hosted` [DukkhaLessClient](https://github.com/DukkhaLess/DukkhaLessClient) - A self-care application for individuals seeking to improve their mental health.
 - `Self Hosted` [DukkhaLessServer](https://github.com/DukkhaLess/DukkhaLessServer) - The backend server for the DukkhaLess service.
+-  [minulo](https://minulo.app/en/) - Hides Instagram Reels and YouTube Shorts on iPhone and Android while messages and regular videos still work, for people who want to scroll less without deleting their social apps.
 -  [Moodpath](https://mymoodpath.com/en/) - Interactive, app-based screening, created to recognize symptoms of depression.
 -  [Nyxo](https://nyxo.app) – Open source sleep tracking and sleep coaching app for iOS and Android.
 -  [One-Minute Akari](https://ai-akari.ai/one-minute/en) - Free, no-signup 60-second web tool that lets someone choose a difficult state and immediately receive one small concrete action, without personal writing or a sales pitch.

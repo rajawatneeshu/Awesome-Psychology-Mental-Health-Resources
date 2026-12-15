@@ -93,6 +93,7 @@ A curated list of the best resources in psychology and mental health, covering b
 - [PsyWellPath](https://psywellpath.com/)
 - [Positive Psychology](https://positivepsychology.com/)
 - [Greater Good Magazine](https://greatergood.berkeley.edu/)
+- [Health Vietnam Mental Health & Sleep Tools](https://healthvietnam.com/en/tools) - Free, no-signup, browser-private mental health and sleep screeners (PHQ-9, GAD-7, MDQ, AUDIT-C, 90-minute sleep cycle calculator) paired with evidence-based multilingual guides (CC BY 4.0; educational/non-diagnostic reference).
 - [OpenMinds Quarterly](https://www.openmindsquarterly.com/)
 - [kuakua.app](https://kuakua.app/)
 - [Positive Psychology](https://positivepsychology.com/)
